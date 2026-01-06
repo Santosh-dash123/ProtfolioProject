@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santosh Dash Protfolio</title>
+    <link href="bootstrap.min.css" rel="stylesheet" />
+    <style>
+      #navMenuName {
+        color: white;
+        height: 50px;
+        width: 50px;
+        background-color: rebeccapurple;
+        padding: 10px;
+        border-radius: 10px;
+      }
+      .section-title {
+        color: #0b68f2;
+        font-weight: bold;
+      }
+      .gallery-img {
+        cursor: pointer;
+        transition: 0.3s;
+      }
+      .gallery-img:hover {
+        transform: scale(1.05) !important;
+      }
+
+      .nav-link-color:hover {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar Section -->
+    <section id="secNavbar">
+      <nav class="navbar navbar-expand-lg navbar-light bg-primary sticky-top">
+        <div class="container-fluid">
+          <a class="navbar-brand text-white" href="#"
+            ><span id="navMenuName">SD</span> Protfolio</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item nav-link-color">
+                <a
+                  class="nav-link active text-white"
+                  aria-current="page"
+                  href="#secHome"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-link-color text-white" href="#secAboutUs"
+                  >About Us</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-link-color text-white" href="#secGallery"
+                  >Gallery</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link nav-link-color text-white"
+                  href="#secProjects"
+                  >Projects</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link nav-link-color text-white"
+                  href="#secContacts"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </section>
+
+    <!-- Home Section -->
+    <section id="secHome">
+      <div
+        id="carouselExampleCaptions"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div
+            class="carousel-item active"
+            style="height: 400px; background-size: cover"
+          >
+            <img
+              src="https://dummyimage.com/1600x400/0b5ed7/f8f9fa&text=Portfolio+Santosh+Dash"
+              class="d-block w-100"
+              alt="..."
+            />
+          </div>
+          <div class="carousel-item" style="height: 400px">
+            <img
+              src="https://dummyimage.com/1600x400/0b5ed7/f8f9fa&text=Portfolio+Swayam+Sai+Suchitra"
+              class="d-block w-100"
+              style="background-size: cover"
+              alt="..."
+            />
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="secAboutUs" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4 section-title">About Me</h2>
+        <div class="row align-items-center">
+          <div class="col-md-7">
+            <h5>
+              I Am <strong> Santosh Dash</strong> a .NET FULLSTACK DEVELOPER
+              having 2 years of industry experience.
+            </h5>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Distinctio sequi doloremque temporibus adipisci illum harum quidem
+              repudiandae iusto labore a consectetur nemo blanditiis
+              perspiciatis inventore aliquam ex asperiores, quae fuga. Minus
+              natus eos facilis quo beatae, fugit odit, quisquam possimus
+              tenetur sint nam, recusandae assumenda similique accusamus
+              voluptatibus perspiciatis commodi illum id. Laudantium provident
+              commodi eius nulla consequatur necessitatibus rerum. Iusto sunt
+              incidunt ducimus tenetur eum aspernatur unde vitae dolor quo quos
+              suscipit quae dignissimos consequuntur deleniti debitis voluptates
+              eius possimus est odit alias enim, repellat expedita illum.
+              Laborum, eos!
+            </p>
+          </div>
+          <div class="col-md-5 text-center">
+            <img
+              src="https://dummyimage.com/250x250/0b5ed7/f8f9fa&text=Santosh+Dash"
+              class="rounded-circle img-fluid"
+              alt="Profile"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="secGallery" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4 section-title">Gallery</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <img
+              src="https://dummyimage.com/400x300/0d6efd/ffffff&text=Gallery+Image+1"
+              class="img-fluid gallery-img"
+            />
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://dummyimage.com/400x300/0d6efd/ffffff&text=Gallery+Image+2"
+              class="img-fluid gallery-img"
+            />
+          </div>
+          <div class="col-md-4">
+            <img
+              src="https://dummyimage.com/400x300/0d6efd/ffffff&text=Gallery+Image+3"
+              class="img-fluid gallery-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="secProjects" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4 section-title">Projects</h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="https://dummyimage.com/400x200/0d6efd/ffffff&text=Expense+Tracker"
+                class="card-img-top"
+                alt="project"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Expense Tracker</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make up
+                  the bulk of the card's content.
+                </p>
+                <a href="#" class="btn btn-primary btn-sm">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="https://dummyimage.com/400x200/0d6efd/ffffff&text=CMS1+Website"
+                class="card-img-top"
+                alt="project"
+              />
+              <div class="card-body">
+                <h5 class="card-title">CMS Website</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make up
+                  the bulk of the card's content.
+                </p>
+                <a href="#" class="btn btn-primary btn-sm">View Project</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img
+                src="https://dummyimage.com/400x200/0d6efd/ffffff&text=Odisha+Portal"
+                class="card-img-top"
+                alt="project"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Odisha Portal</h5>
+                <p class="card-text">
+                  Some quick example text to build on the card title and make up
+                  the bulk of the card's content.
+                </p>
+                <a href="#" class="btn btn-primary btn-sm">View Project</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="#" class="btn btn-primary btn-md">Show All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section id="secContacts" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4 section-title">Contact Us</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <form
+              method="post"
+              action="https://script.google.com/macros/s/AKfycbwE1x2mBmSJ8fKyyWwdt3uom9dhgiSH7qernp0l2sM9ahYBbIryXllOIaS5fKB2MYo-9A/exec"
+            >
+              <input
+                type="text"
+                name="name"
+                class="form-control mb-3"
+                placeholder="Your Name"
+              />
+              <input
+                type="email"
+                name="email"
+                class="form-control mb-3"
+                placeholder="Email Address"
+              />
+              <textarea
+                class="form-control mb-3"
+                name="message"
+                placeholder="Message"
+              ></textarea>
+              <button class="btn btn-primary w-100" type="submit">
+                Send Message
+              </button>
+            </form>
+          </div>
+          <div class="col-md-6">
+            <ul class="nav nav-tabs">
+              <li class="nav-item">
+                <button
+                  class="nav-link active"
+                  data-bs-toggle="tab"
+                  data-bs-target="#address"
+                >
+                  Address
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  class="nav-link"
+                  data-bs-toggle="tab"
+                  data-bs-target="#map"
+                >
+                  Map
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content border p-3">
+              <div class="tab-pane fade show active" id="address">
+                <p>Bhubaneswar, Odisha, India</p>
+              </div>
+              <div class="tab-pane fade" id="map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.248972075186!2d86.27908607501273!3d20.372621981117625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1bd592902cfdf5%3A0x112e4f64a45638e3!2sBibhuti%20Dash%20House!5e0!3m2!1sen!2sin!4v1766891072096!5m2!1sen!2sin"
+                  width="100%"
+                  height="200"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-primary text-white text-center py-3">
+      Developed By @OdishaItLearners
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+  </body>
+</html>
